@@ -59,7 +59,7 @@ CONFIG_ESP_MATTER_MAX_DEVICE_TYPE_COUNT=32
 
 # Later default wins over the =y at the top of this file (same as master C5).
 # Matter.cpp sets Wi-Fi buffer counts; this only keeps Wi-Fi/lwIP out of PSRAM.
-CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=n
+# CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=n
 
 
 #
@@ -72,4 +72,4 @@ CONFIG_ZB_RADIO_NATIVE=y
 
 
 
-CONFIG_SPIRAM_ALLOW_BSS_SEG_EXTERNAL_MEMORY=y
+# CONFIG_SPIRAM_ALLOW_BSS_SEG_EXTERNAL_MEMORY is not set
